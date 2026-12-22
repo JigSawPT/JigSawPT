@@ -23,7 +23,8 @@ public at the moment:
   a Windows-first evidence lab for measured MoE placement decisions and the
   reproducible companion to my broader MoE Autopilot research.
 
-The core MoE Autopilot research repository is being prepared for public release.
+The core MoE Autopilot research repository is public:
+**[moe-autopilot](https://github.com/JigSawPT/moe-autopilot)**.
 
 ## Engineering principles
 
