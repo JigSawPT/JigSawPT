@@ -9,16 +9,17 @@ trust boundaries, reproducible evidence, and practical human control.
 
 ## Featured work
 
-My public projects live under **[JCOM Labs](https://github.com/jcomlabs)**:
+My projects live under **[JCOM Labs](https://github.com/jcomlabs)**. These are not
+public at the moment:
 
-- **[Axiomux](https://github.com/jcomlabs/axiomux)** — a multi-provider agent
+- **Axiomux** — a multi-provider agent
   harness with governed memory, skills, effect-aware fallback, and fusion;
-- **[Window Swap](https://github.com/jcomlabs/window-swap)** — a focused
+- **Window Swap** — a focused
   Windows utility for snapped-window workflows.
-- **[Code Hangar](https://github.com/jcomlabs/code-hangar)** — a local-first
+- **Code Hangar** — a local-first
   context engine for inspecting AI-assisted projects across tools, sessions,
   files, and recorded changes.
-- **[MoE Autopilot Studio](https://github.com/jcomlabs/moe-autopilot-studio)** —
+- **MoE Autopilot Studio** —
   a Windows-first evidence lab for measured MoE placement decisions and the
   reproducible companion to my broader MoE Autopilot research.
 
